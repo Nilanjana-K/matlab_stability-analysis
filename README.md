@@ -44,4 +44,4 @@ It focuses on first-order engineering insight rather than high-fidelity modeling
 
 ## Author
 Nilanjana K
-Second Year BE Aeronautical Engineering Student
+(Second Year BE Aeronautical Engineering Student)
